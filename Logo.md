@@ -1,1 +1,1 @@
-![icon](https://user-images.githubusercontent.com/52235757/69700015-491d4e00-114e-11ea-9f89-aa03d4dbf487.png)
+![AlignTime icon](https://user-images.githubusercontent.com/52235757/70121671-f0acfa00-16d3-11ea-8b2b-055576fcad99.png)
