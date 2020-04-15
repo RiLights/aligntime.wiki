@@ -24,6 +24,6 @@ If you forget to start or stop the timer, edit history by adding time you've spe
 Aligners,Aligners Timer,Invisalign,Invisalign Timer,SmileDirectClub,TrayMinder
 
 
-We also need to include this disclaimer 
+**We also need to include this disclaimer** 
 
 All product names, trademarks and registered trademarks are property of their respective owners. All company, product and service names used are for identification purposes only. Use of these names,trademarks and brands does not imply endorsement.
