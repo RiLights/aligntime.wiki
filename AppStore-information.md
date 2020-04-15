@@ -18,4 +18,4 @@ If you forget to start or stop the timer, edit history by adding wear time or of
 - Enter all of the treatment data during the initial set up (no signing up required) with the ability to modify it later, if needed.
 - Enjoy friendly and minimalistic UI without paid advertisement. Say 'no' to annoying banners.
 **Keywords:**
-Aligners Reminder,Aligners Timer,TrayMinder,Invisalign,Invisalign Timer,Invisalign Reminder
+Aligners,Aligners Timer,Invisalign,Invisalign Timer,SmileDirectClub,TrayMinder
