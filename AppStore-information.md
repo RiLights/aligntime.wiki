@@ -1,3 +1,5 @@
+### English
+
 **Subtitle**
 Simple Aligner Time Tracker
 
@@ -35,7 +37,7 @@ All product names, trademarks and registered trademarks are property of their re
 **Subtitle**
 Додаток для користувачів елайнерів
 
-**Promo text** AlignTime був створений користувачами Invisalign® аби допомогти іншим користувачам під час лікування за допомогою системи Invisalign®.
+**Promo Text** AlignTime був створений користувачами Invisalign® аби допомогти іншим користувачам під час лікування за допомогою системи Invisalign®.
 
 
 **Description** Поєднавши в собі весь функціонал, необхідний для відстежування часу, протягом якого користувач носить елайнери, AlignTime є додатком, який в першу чергу покликаний полегшити життя користувачів на шляху до ідеальної усмішки.
@@ -60,7 +62,7 @@ All product names, trademarks and registered trademarks are property of their re
 
 **Subtitle** Приложение для пользователей элайнеров
 
-Promo Text AlignTime был создан пользователями Invisalign® чтобы помочь другим пользователям при лечении с помощью системы Invisalign®.
+**Promo Text** AlignTime был создан пользователями Invisalign® чтобы помочь другим пользователям при лечении с помощью системы Invisalign®.
 
 **Description** 
 
