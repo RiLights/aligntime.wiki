@@ -17,7 +17,7 @@ AlignTime helps you stay on track with Invisalign® treatment by providing a sim
 - Reminder notifications, easy to set, so you would never forget to put your aligners on again.
 - Wear time recorded for every day to help you reach your goal faster.
 If you forget to start or stop the timer, edit history by adding time you've spent without aligners.
-- Calendar with the ability to view wear times. Days with wear time less than 20 hours, will be highlighted in amber.
+- Calendar with the ability to view wear times. Days with wear time, less than the target amount of hours noted during your set up, will be highlighted in amber.
 - Enter all of the treatment data during the initial set up (no signing up required) with the ability to modify it later, if needed.
 - Enjoy friendly and minimalistic UI without paid advertisement. Say 'no' to annoying banners.
 
@@ -47,9 +47,9 @@ All product names, trademarks and registered trademarks are property of their re
 **Key Features:**
 -	Завдяки повідомленням з нагадуваннями ви більше ніколи не забудете одягнути елайнери після прийомів їжі.
 -	Час, протягом якого ви носили елайнери, щодня буде записуватися в історію. Навіть якщо ви забули зупинити таймер, ви завжди можете відредагувати історію додавши час, протягом якого ви не носили елайнер.
--	За допомогою календаря ви зможете переглянути, скільки годин ви носили елайнери протягом того чи іншого дня. Дні, коли час з елайнерами був менше двадцяти годин будуть підсвічуватися бурштиновим кольором
--	Внесіть план вирівнювання в додаток відразу після завантаження, а при необхідності ви зможете змінити його в налаштуваннях 
--	Насолоджуйтеся мінімалістичним та дружнім інтерфейсом без надокучливої реклами
+-	За допомогою календаря ви зможете переглянути, скільки годин ви носили елайнери протягом того чи іншого дня. Дні, коли час з елайнерами був менше, аніж рекомендований час носіння елайнерів, будуть підсвічуватися бурштиновим кольором.
+-	Внесіть план вирівнювання в додаток відразу після завантаження, а при необхідності ви зможете змінити його в налаштуваннях.
+-	Насолоджуйтеся мінімалістичним та дружнім інтерфейсом без надокучливої реклами.
 
 
 **Keywords:** Елайнери,Інвізілайн,Invisalign,Invisalign Timer,SmileDirectClub,TrayMinder
@@ -73,7 +73,7 @@ All product names, trademarks and registered trademarks are property of their re
 **Key Features:**
 - Благодаря сообщениям с напоминаниями вы больше никогда не забудете надеть элайнеры после приемов пищи.
 - Время, в течение которого вы носили элайнеры, ежедневно будет записываться в историю. Даже если вы забыли остановить таймер, у вас всегда есть возможность отредактировать историю просто добавив время, в течение которого вы не носили элайнер.
-- С помощью календаря можно просмотреть, сколько часов вы носили элайнеры в тот или инной день. Дни, когда вы носили элайнеры менее двадцати, часов будут подсвечиваться янтарным цветом.
+- С помощью календаря можно просмотреть, сколько часов вы носили элайнеры в тот или инной день. Дни, когда вы носили элайнеры менее чем рекомендованое время, будут подсвечиваться янтарным цветом.
 - Внесите план выравнивания в приложение сразу после загрузки, а при необходимости измените его в настройках.
 - Наслаждайтесь минималистическим и дружественным интерфейсом без назойливой рекламы.
 
